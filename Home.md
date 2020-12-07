@@ -12,6 +12,7 @@ What's more, the project learned a lot from project
 ------------------------------
 Toolchain version:  
   > crosstool-ng-1.22.0-80-g6c4433a.  
+
 Chip:  
   > ESP32-LyraTD-MSC_A v2.2.  
   
